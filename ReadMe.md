@@ -23,4 +23,4 @@ Core learning outcomes here was:
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### Read full written report.
-[View Full Report](cosc343report/myreport.pdf)
+[View Full Report](cosc343report/COSC343_Assignment_2_report.pdf)
